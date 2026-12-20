@@ -1,3 +1,18 @@
+# Roger Skyline 1
+
+System and network administration project from 42 School: set up a **Debian VM** from scratch and secure it.
+
+**What's covered** (detailed step-by-step guide in French below):
+
+- Debian install on VirtualBox with a custom partition layout
+- Non-root sudo user and static IP
+- SSH on a custom port with public key authentication
+- Firewall and DDoS protection with `iptables`
+- Cron jobs: package update script and a watcher that emails root when the crontab changes (`update_script.sh`, `check_cron.sh`)
+- Nginx web server with a self-signed SSL certificate
+
+---
+
 ***Roger-Skyline***
 Creation de VM et Administration Systèmes et Réseaux.
 --
